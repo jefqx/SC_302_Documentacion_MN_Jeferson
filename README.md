@@ -1,1 +1,8 @@
-# SC_302_Documentacion_MN_Jeferson
+# SC\_302\_Documentacion\_MN\_Jeferson
+
+
+
+Esta es mi primera practica con GitHub.
+
+
+
